@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Centro de Juegos y Guías",
+  "short_name": "Juegos",
+  "description": "Centro de juegos: Isla Gigante FPS con tienda y misiones diarias, Reinos de Aether, guías y más.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#08111f",
+  "theme_color": "#08111f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
